@@ -23,5 +23,5 @@ Rather than burying reusable algorithms inside monolithic manuscript repositorie
 ## Notes on code and licensing
 
 - All repositories are licensed under **BSD-3-Clause**.
-- All code (packages, scripts, functions, comments, configs, tests) and documentation (`README.md`, `docs/`) are written in English and self-contained.
+- All code (packages, scripts, functions, comments, configs, tests), documentation (`README.md`, `docs/`), and figures (`examples/generate_figures.py`, pure Python + `matplotlib`, zero R dependencies) are written in English and self-contained.
 - Companion method notebooks and walk-throughs: [williamjot.github.io/thwaites-notebooks](https://williamjot.github.io/thwaites-notebooks/)
