@@ -23,5 +23,5 @@ Rather than burying reusable algorithms inside monolithic manuscript repositorie
 ## Notes on code and licensing
 
 - All repositories are licensed under **BSD-3-Clause**.
-- Documentation (`README.md`, `docs/`) is in English; copied source modules preserve their original Portuguese docstrings and identifiers from the parent manuscript pipelines.
+- All code (packages, scripts, functions, comments, configs, tests) and documentation (`README.md`, `docs/`) are written in English and self-contained.
 - Companion method notebooks and walk-throughs: [williamjot.github.io/thwaites-notebooks](https://williamjot.github.io/thwaites-notebooks/)
